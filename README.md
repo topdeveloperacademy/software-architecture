@@ -18,21 +18,19 @@
   * [The 5 Reasons Why System Design Interview Questions are Hard and What to Do About It](https://topdeveloperacademy.com/articles/the-5-reasons-why-system-design-interview-questions-are-hard-and-what-to-do-about-it)
   * [Top 5 Books for Software Engineers and Software Architects](https://topdeveloperacademy.com/articles/top-5-books-for-software-engineers-and-software-architects)
 ### Online Courses 
-* Software Architecture and System Design
+* **Software Architecture and System Design**
   * [Certified Professional for Software Architecture - Foundation Level (iSAQB CPSA-F) Training](https://topdeveloperacademy.com/certified-professional-for-software-architecture-foundational-level-training-cpsa-f)
   * [Software Architecture & Design of Large Scale Systems](https://topdeveloperacademy.com/course-coupon/software-architecture-design-of-modern-large-scale-systems)
   * [The Complete Microservices & Event-Driven Architecture](https://topdeveloperacademy.com/course-coupon/the-complete-microservices-event-driven-architecture)
   * [The Complete Cloud Computing Software Architecture Patterns](https://topdeveloperacademy.com/course-coupon/the-complete-cloud-computing-software-architecture-patterns)
   * [Software Architecture & System Design Practical Case Studies](https://topdeveloperacademy.com/course-coupon/software-architecture-system-design-practical-case-studies)
   * [Software Architecture & System Design - Practice Tests](https://topdeveloperacademy.com/course-coupon/software-architecture-system-design-practice-tests)
-* Distributed Systems
+* **Distributed Systems**
   * [Distributed Systems & Cloud Computing with Java](https://topdeveloperacademy.com/course-coupon/distributed-systems-cloud-computing-with-java)
-
-
 
 ## Advanced Java Programming
 ### Articles    
-* Advanced Java Programming, Multithreading, and Performance
+* **Advanced Java Programming, Multithreading, and Performance**
   *  [Python Multithreading vs. Java Multithreading - Important Considerations for High Performance Programming](https://topdeveloperacademy.com/articles/python-multithreading-vs-java-multithreading-important-considerations-for-high-performance-programming)
   *  [Java PriorityBlockingQueue - Thread-Safe and Memory Efficient Concurrent Heap](https://topdeveloperacademy.com/articles/java-priorityblockingqueue-thread-safe-and-memory-efficient-concurrent-heap)
   *  [Java ArrayBlockingQueue - A High Performance Data Structure for a Multithreaded Application](https://topdeveloperacademy.com/articles/java-arrayblockingqueue-a-thread-safe-bound-size-queue)
@@ -41,9 +39,9 @@
   *  [The Hidden Benefits of Java Multithreading](https://topdeveloperacademy.com/articles/the-hidden-benefits-of-java-multithreading)
   *  [Top 3 Projects for Java Concurrency](https://topdeveloperacademy.com/articles/top-three-projects-for-java-concurrency)
 ### Online Courses
-* Java Multithreading, Concurrency, and High Performance
+* **Java Multithreading, Concurrency, and High Performance**
   * [Java Multithreading, Concurrency & Performance Optimization](https://topdeveloperacademy.com/course-coupon/java-multithreading-concurrency-performance-optimization)
   * [Java Multithreading & Concurrency - Interview Practice Exams](https://topdeveloperacademy.com/course-coupon/java-multithreading-concurrency-interview-practice-exams)
-* Advanced Java Programming
+* **Advanced Java Programming**
   * [Advanced Java Topics: Java Reflection - Master Class](https://topdeveloperacademy.com/course-coupon/java-reflection-master-class)
   * [Advanced Java Challenge - Interview Practice Tests](https://topdeveloperacademy.com/course-coupon/advanced-java-challenge-interview-practice-tests)       
